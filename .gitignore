@@ -3,6 +3,9 @@ SPEC.md
 assets/photo-original.jpg
 node_modules/
 
+# files waiting for Kieron's approval before publishing
+pending/
+
 # unreviewed CV, not published yet
 cv/
 assets/cv.pdf
