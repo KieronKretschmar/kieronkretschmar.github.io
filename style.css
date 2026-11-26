@@ -114,7 +114,7 @@ body {
   font: 17px/1.5 "Source Serif 4", Georgia, serif;
 }
 main {
-  max-width: 46rem;
+  max-width: 52rem;
   margin-inline: auto;
 }
 h1,
@@ -190,9 +190,11 @@ h2 {
   text-transform: uppercase;
   color: var(--mute);
 }
+/* Lists without dates start where the dated rows' text starts, so every section shares one text edge */
 .plain {
   display: grid;
   gap: 6px;
+  padding-left: calc(4.6rem + 10px);
 }
 
 /* Dated rows: date in a narrow column, entry beside it */
@@ -234,6 +236,9 @@ details .rows {
 
 
 @media (max-width: 640px) {
+  .plain {
+    padding-left: 0;
+  }
   body {
     padding-block: 32px;
   }
