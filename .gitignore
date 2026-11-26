@@ -1,0 +1,21 @@
+SPEC.md
+.claude/
+assets/photo-original.jpg
+node_modules/
+
+# unreviewed CV, not published yet
+cv/
+assets/cv.pdf
+
+# local tooling artifacts
+.bash_profile
+.bashrc
+.gitconfig
+.gitmodules
+.idea
+.mcp.json
+.profile
+.ripgreprc
+.vscode
+.zprofile
+.zshrc
