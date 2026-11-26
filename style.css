@@ -87,6 +87,7 @@
   --fg: #1f2328;
   --mute: #63676d;
   --link: #274c8a;
+  --accent: #ad5278;
   --line: #dddbd6;
 }
 @media (prefers-color-scheme: dark) {
@@ -95,6 +96,7 @@
     --fg: #e4e3e0;
     --mute: #9c9ea3;
     --link: #8fb0e6;
+    --accent: #dd94b0;
     --line: #33343a;
   }
 }
@@ -257,4 +259,25 @@ details .rows {
   h2 {
     margin-bottom: 8px;
   }
+}
+
+/* Rose is the only accent; there is no blue. Links are in the text colour with a rose
+   underline and turn rose on hover; the label and date columns are rose. */
+a {
+  color: var(--fg);
+  text-decoration-line: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.16em;
+}
+a:hover {
+  color: var(--accent);
+}
+a:focus-visible,
+summary:focus-visible {
+  outline-color: var(--accent);
+}
+h2,
+.d {
+  color: var(--accent);
 }
